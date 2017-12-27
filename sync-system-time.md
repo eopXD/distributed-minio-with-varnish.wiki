@@ -1,4 +1,3 @@
-# Adjust time setting of server
 #### environment -- CentOS Linux release 7.4.1708
 
 install **ntp**
