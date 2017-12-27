@@ -1,6 +1,6 @@
 #### environment -- CentOS Linux release 7.4.1708
 
-###### Step 1: install minio
+##### Step 1: install minio
 install wget, httpd
 ```bash
 sudo yum install -y wget httpd
