@@ -1,12 +1,15 @@
 Installation
-- [minio](https://github.com/eopXD/minio/wiki/Install-minio)
-- [varnish](https://github.com/eopXD/minio/wiki/Install-Varnish)
+- [minio](https://github.com/eopXD/distributed-minio-with-varnish/wiki/Install-minio)
+- [varnish](https://github.com/eopXD/distributed-minio-with-varnish/wiki/Install-Varnish)
 
-Configuration
+Configuration-minio
 - [minio]()
-- [varnish](https://github.com/eopXD/minio/wiki/Configure-varnish)
+
+Configuration-varnish
+- [varnish](https://github.com/eopXD/distributed-minio-with-varnish/wiki/Configure-varnish)
+- [health check](https://github.com/eopXD/distributed-minio-with-varnish/wiki/varnish-health-check)
 
 Overcome problems
-- [firewall](https://github.com/eopXD/minio/wiki/Configure-firewall)
-- [system time](https://github.com/eopXD/minio/wiki/Sync-system-time)
+- [firewall](https://github.com/eopXD/distributed-minio-with-varnish/wiki/Configure-firewall)
+- [system time](https://github.com/eopXD/distributed-minio-with-varnish/wiki/Sync-system-time)
 - [.probe](https://github.com/eopXD/distributed-minio-with-varnish/wiki/.probe-for-minio)
