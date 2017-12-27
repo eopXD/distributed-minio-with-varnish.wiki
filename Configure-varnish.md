@@ -1,4 +1,3 @@
-# Configure varnish
 #### environment -- CentOS Linux release 7.4.1708
 Assume we have 2 servers with distributed minio connected, and 4 disks on each server, which makes an 8 server distributed minio.
 Server 1:
