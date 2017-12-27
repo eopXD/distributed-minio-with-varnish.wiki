@@ -46,6 +46,7 @@ http://10.0.2.13/home/user1/A http://10.0.2.13/home/user1/B \
 http://10.0.2.13/home/user1/C http://10.0.2.13/home/user1/D 
 ```
 Make sure the shell script on **both** of your servers is the **same**.
+Use **scp** to copy files between servers.
 
 If there is failure in the middle of the shell script, can use **nmap** to check used ports. 
 Reboot the server to clear **the mysterious cslistener**. 
