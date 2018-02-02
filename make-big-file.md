@@ -1,0 +1,3 @@
+```
+fallocate -l [filesize] [filename]
+```
