@@ -4,6 +4,7 @@ Installation
 
 Configuration-minio
 - [minio]()
+- [heal file](https://github.com/eopXD/distributed-minio-with-varnish/wiki/heal-your-file)
 
 Configuration-varnish
 - [varnish](https://github.com/eopXD/distributed-minio-with-varnish/wiki/Configure-varnish)
