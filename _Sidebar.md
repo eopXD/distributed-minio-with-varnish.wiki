@@ -14,3 +14,4 @@ Overcome problems
 - [system time](https://github.com/eopXD/distributed-minio-with-varnish/wiki/Sync-system-time)
 - [.probe](https://github.com/eopXD/distributed-minio-with-varnish/wiki/.probe-for-minio)
 - [encoding](https://github.com/eopXD/distributed-minio-with-varnish/wiki/encoding)
+- [make big file](https://github.com/eopXD/distributed-minio-with-varnish/wiki/make-big-file)
